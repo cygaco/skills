@@ -70,7 +70,7 @@ Run these from the folder that contains your app's folder. `your-app` stands for
 bash (macOS, Linux):
 
 ```bash
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 mkdir -p your-app/.claude/commands
 cp skills/plain/command/plain.md your-app/.claude/commands/plain.md
 cp -r skills/plain/kit your-app/.claude/plain
@@ -79,7 +79,7 @@ cp -r skills/plain/kit your-app/.claude/plain
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 New-Item -ItemType Directory -Force your-app/.claude/commands | Out-Null
 Copy-Item skills/plain/command/plain.md your-app/.claude/commands/plain.md
 Copy-Item -Recurse skills/plain/kit your-app/.claude/plain

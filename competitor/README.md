@@ -66,7 +66,7 @@ Run these from the folder that contains your app's folder. `your-app` stands for
 bash (macOS, Linux):
 
 ```bash
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 mkdir -p your-app/.claude/commands
 cp skills/competitor/command/competitor.md your-app/.claude/commands/competitor.md
 cp -r skills/competitor/kit your-app/.claude/competitor
@@ -75,7 +75,7 @@ cp -r skills/competitor/kit your-app/.claude/competitor
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 New-Item -ItemType Directory -Force your-app/.claude/commands | Out-Null
 Copy-Item skills/competitor/command/competitor.md your-app/.claude/commands/competitor.md
 Copy-Item -Recurse skills/competitor/kit your-app/.claude/competitor

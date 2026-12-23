@@ -77,7 +77,7 @@ Run these from the folder that contains your app's folder. `your-app` stands for
 bash (macOS, Linux, Git Bash on Windows):
 
 ```bash
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 if [ -e your-app/.claude/agents/twin.md ] || [ -e your-app/.claude/commands/twin.md ] || [ -e your-app/.claude/twin ]; then
   echo "twin is already installed in your-app. Nothing was copied. To upgrade, follow the upgrade steps under Install in skills/twin/README.md."
 else
@@ -91,7 +91,7 @@ fi
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 if ((Test-Path your-app/.claude/agents/twin.md) -or (Test-Path your-app/.claude/commands/twin.md) -or (Test-Path your-app/.claude/twin)) {
   Write-Host "twin is already installed in your-app. Nothing was copied. To upgrade, follow the upgrade steps under Install in skills/twin/README.md."
 } else {

@@ -43,7 +43,7 @@ Run these from the folder that contains your app's folder. `your-app` stands for
 bash (macOS, Linux):
 
 ```bash
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 mkdir -p your-app/.claude/commands
 cp skills/lastmile/command/lastmile.md your-app/.claude/commands/lastmile.md
 cp -r skills/lastmile/kit your-app/.claude/lastmile
@@ -52,7 +52,7 @@ cp -r skills/lastmile/kit your-app/.claude/lastmile
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/<your-github-username>/skills
+git clone https://github.com/cygaco/skills
 New-Item -ItemType Directory -Force your-app/.claude/commands | Out-Null
 Copy-Item skills/lastmile/command/lastmile.md your-app/.claude/commands/lastmile.md
 Copy-Item -Recurse skills/lastmile/kit your-app/.claude/lastmile
